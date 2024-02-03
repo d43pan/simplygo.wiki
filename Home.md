@@ -12,14 +12,25 @@
 * Organization 
   * Subdomain
 
-Users belong to many organizations 
+Users belong to many organizations.  
 
-Redirects belong to one organization 
+Redirects belong to one organization.  
 
-Redirects belong to one user
+Redirects belong to one user.  
+
+Redirects are soft deleted.
+Redirects are unique at the path,url for each organization.  
+
+Organizations have rbac which control the behavior of actions for path, user, org. 
+
+Organization roles.
+* Admin - can change organization settings.
+* User - can create and delete redirects 
 
 
-Routes
+
+
+## Routes
 <organization>.hostname
 
 
