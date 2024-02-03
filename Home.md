@@ -22,6 +22,8 @@ Routes
 <organization>.hostname
 
 
-/r/<path>/<path_action>
-/u/<user>/<user_action>
-/o/<org>/<•
+/go/<path>/<path_action>  
+/u/<user>/<user_action>  
+/o/<org>/<org_action>
+/a/<app_path>
+/<single_chars_reserved>/
