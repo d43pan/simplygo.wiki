@@ -23,8 +23,10 @@ Routes
 <organization>.hostname
 
 
+‘’’
 /go/<path>/<path_action>  
 /u/<user>/<user_action>  
-/o/<org>/<org_action>
-/a/<app_path>
+/o/<org>/<org_action> 
+/a/<app_path>  
 /<single_chars_reserved>/
+‘’’
