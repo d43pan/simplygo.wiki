@@ -1,15 +1,16 @@
 ## Entities 
 
 * Redirect
-* * Path
-* * Params (optional)
-* * URL
+  * Path
+  * URL 
+  * Path Params (optional)
+  * Tags (optional)
 
 * User
-* * Email
+  * Email
 
 * Organization 
-* * Subdomain
+  * Subdomain
 
 Users belong to many organizations 
 
